@@ -1,0 +1,323 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background: url(../img/Hero.png) no-repeat;
+    background-size: cover;
+    padding: 0 0 50px 0;
+}
+
+.navbar {
+    background: #ffffff90;
+    padding: 10px 95px;
+}
+
+.signin {
+    display: flex;
+    align-items: center;
+    gap: 1.125em;
+    justify-content: flex-end;
+}
+
+.navbar ul li figure {
+    margin: 0;
+    text-align: center;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 2.25em;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar a {
+    color: #FFF;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.navbar a:hover {
+    color: #FF823F;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+a.signin {
+    padding: 10px 15px;
+    gap: 10px;
+    border-radius: 30px;
+    background: #FFF;
+    color: #FF823F;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+select.divisas {
+    background-color: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 0.7em;
+    padding: 0.2em 1em;
+    font-size: 16px;
+    font-family: Montserrat;
+    font-weight: bold;
+    cursor: pointer;
+
+
+}
+
+select.divisas:focus {
+    outline: none;
+    border-color: white;
+}
+
+.divisas option {
+    background-color: rgba(79, 53, 39, 0.56);
+    color: white;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.hero h1 {
+    color: #FF5C00;
+    text-align: right;
+    font-family: "Tungsten Narrow";
+    font-size: 110px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 110px;
+    text-transform: uppercase;
+}
+
+.hero p {
+    color: #000;
+    text-align: right;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 160%;
+}
+
+.hero a {
+    padding: 10px 15px;
+    gap: 10px;
+    border-radius: 20px;
+    background: #FFF;
+    color: #FF823F;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+article.hero {
+    margin: 4em 0;
+    padding: 3em 3em;
+    border-radius: 30px;
+    background: linear-gradient(90deg, rgba(153, 153, 153, 0.00) 0.08%, rgba(255, 255, 255, 0.80) 99.92%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.filtros {
+    background-color: #FFF;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+label.subtitulofiltros {
+    color: #0B2727;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+input.formfiltros,
+select.formfiltros {
+    border: none;
+    color: #6E7074;
+    font-family: Montserrat;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+h4.subtitulo {
+    color: #000;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+p.textosecundario {
+    color: #6E7074;
+    font-family: Montserrat;
+    font-size: 12px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+.tarjetas1 article {
+    border-radius: 16px;
+    border-right: 1px solid #FF5C00;
+    border-bottom: 1px solid #FF5C00;
+}
+
+h3.queofrecemos {
+    color: #FF823F;
+    font-family: "Tungsten Narrow";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.titulos {
+    color: var(--heading-color, #0B2727);
+    font-family: Montserrat;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+p.exp {
+    color: #6E7074;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}
+
+.destinoselegidos h3 {
+    color: #FF5C00;
+    font-family: Montserrat;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.destinoselegidos p {
+    color: #000;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+}
+
+.destinoselegidos h5 {
+    color: #000;
+    font-family: Montserrat;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+}
+
+.destinoselegidos a {
+    width: 137px;
+    padding: 10px 15px;
+    border-radius: 20px;
+    background: #FFF;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.50);
+
+    color: #FF823F;
+    font-family: Montserrat;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+article.destinoselegidos {
+    border-radius: 10px;
+    background: #FFF;
+    box-shadow: 0 4px 30px 0 rgba(43, 27, 18, 0.12);
+    width: 400px;
+}
+
+.reseñas {
+    border-radius: 12px;
+    border: 1px solid #FF5C00;
+}
+
+.suscribirse {
+    padding: 10px 100px;
+}
+
+.suscribirse {
+    background: #CAE5F4;
+}
+
+.suscribirse input {
+    border-radius: 5px;
+    background: #FFF;
+    border: none;
+}
+
+.suscribirse button {
+    width: 137px;
+    padding: 10px 15px;
+    gap: 10px;
+    border-radius: 20px;
+    background: #FF5C00 !important;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    color: #FFF;
+    font-family: 'Montserrat', sans-serif;
+    /* Siempre es bueno poner sans-serif como respaldo */
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: normal;
+    text-transform: uppercase;
+}
+
+.suscribirse form {
+    background: #FFF;
+    border-radius: 10px;
+}
+
+.piedepagina a {
+    color: #6E7074;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+}

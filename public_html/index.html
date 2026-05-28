@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIAFLIGHTS</title>
+    <link rel="icon" type="image/png" href="assets/img/avion.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <section class="container-fluid navbar">
+            <section class="row w-100">
+                <nav class="col-7 d-flex align-items-center">
+                    <ul>
+                        <li>
+                            <figure><a href="#"><img src="assets/img/Logo.png" alt="logo"></a></figure>
+                        </li>
+                        <li><a href="#">VUELOS</a></li>
+                        <li><a href="#">DESTINOS</a></li>
+                        <li><a href="#">OFERTAS</a></li>
+                        <li><a href="#">PAQUETES</a></li>
+                    </ul>
+                </nav>
+                <article class="col-5 d-flex align-items-center justify-content-end gap-3">
+                    <a href="#" class="signin d-inline-flex justify-content-center align-items-center">Iniciar
+                        Sesión</a>
+                    <select name="moneda" id="cambiodivisas" class="divisas">
+                        <option value="0">ARS</option>
+                        <option value="1">USD</option>
+                        <option value="2">EUR</option>
+                    </select>
+                </article>
+            </section>
+        </section>
+        <section class="container">
+            <section class="row">
+                <article class="col-12 hero">
+                    <h1>Encuentra Tu<br>Destino Perfecto</h1>
+                    <p>Explora destinos increíbles, ofertas <br>exclusivas y paquetes diseñados a tu medida.<br>
+                        Tu próxima gran aventura empieza hoy.</p>
+                    <a href="#" class="d-inline-flex justify-content-center align-items-center">DESCUBRIR MAS</a>
+                </article>
+            </section>
+        </section>
+
+        <section class="container">
+            <form action="#" method="" class="row filtros">
+
+                <article class="col-2 d-flex gap-3 align-items-center">
+                    <figure><img src="assets/img/ubicacion.png" alt="vectorubicacion"></figure>
+                    <fieldset class="border-0 p-0 m-0 d-flex flex-column">
+                        <label for="origen" class="subtitulofiltros mb-2">Origen</label>
+                        <input type="text" name="origen" id="origen" placeholder="Lugar de Salida" class="formfiltros">
+                    </fieldset>
+                </article>
+
+                <article class="col-2 d-flex gap-3 align-items-center">
+                    <fieldset class="border-0 p-0 m-0 d-flex flex-column">
+                        <label for="destino" class="subtitulofiltros mb-2">Destino</label>
+                        <input type="text" name="destino" id="destino" placeholder="Destino de llegada"
+                            class="formfiltros">
+                    </fieldset>
+                </article>
+
+                <article class="col-2 d-flex gap-3 align-items-center">
+                    <figure><img src="assets/img/calendar.png" alt="calendario"></figure>
+                    <fieldset class="border-0 p-0 m-0 d-flex flex-column">
+                        <label for="fechasalida" class="subtitulofiltros mb-2">Fecha de Salida</label>
+                        <input type="date" name="fechasalida" id="fechasalida" class="formfiltros">
+                    </fieldset>
+                </article>
+
+                <article class="col-2 d-flex gap-3 align-items-center">
+                    <fieldset class="border-0 p-0 m-0 d-flex flex-column">
+                        <label for="fechallegada" class="subtitulofiltros mb-2">Fecha de Vuelta</label>
+                        <input type="date" name="fechallegada" id="fechallegada" class="formfiltros">
+                    </fieldset>
+                </article>
+
+                <article class="col-2 d-flex gap-3 align-items-center">
+                    <figure><img src="assets/img/pasajeros.png" alt="pasajeros"></figure>
+                    <fieldset class="border-0 p-0 m-0 d-flex flex-column">
+                        <label for="pasajeros" class="subtitulofiltros mb-2">Pasajeros</label>
+                        <select name="pasajeros" id="pasajeros" class="formfiltros">
+                            <option value="0">0</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                        </select>
+                    </fieldset>
+                </article>
+
+                <button type="submit" class="border-0 bg-transparent p-0 col-2">
+                    <img src="assets/img/buscar.png" alt="buscar">
+                </button>
+
+            </form>
+        </section>
+    </header>
+
+    <main>
+
+        <section class="container">
+            <section class="row pt-5 pb-5">
+                <article class="col-3">
+                    <h3 class="queofrecemos">QUE OFRECEMOS</h3>
+                    <p class="titulos">Tenemos los <br>
+                        mejores <br>
+                        servicios</p>
+                </article>
+                <article class="col-9 tarjetas1 d-flex justify-content-between">
+                    <article class="p-3">
+                        <figure><img src="assets/img/mejoresdestinos.png" alt="mejoresdestinos"></figure>
+                        <h4 class="subtitulo">MEJORES DESTINOS</h4>
+                        <p class="textosecundario">Lorem ipsum dolor sit amet, adipisicing elit.</p>
+                    </article>
+                    <article class="p-3">
+                        <figure><img src="assets/img/mejoresguias.png" alt="mejoresguias"></figure>
+                        <h4 class="subtitulo">MEJORES GUÍAS TURISTICOS</h4>
+                        <p class="textosecundario">Lorem ipsum dolor sit amet, adipisicing elit.</p>
+                    </article>
+                    <article class="p-3">
+                        <figure><img src="assets/img/adaptadoavos.png" alt="adaptadoavos"></figure>
+                        <h4 class="subtitulo">EL VIAJE ADAPTADO A VOS</h4>
+                        <p class="textosecundario">Lorem ipsum dolor sit amet, adipisicing elit.</p>
+                    </article>
+                </article>
+            </section>
+
+        </section>
+
+        <section class="container">
+            <section class="row mt-5 mb-5">
+                <h2 class="titulos mt-4 mb-5">LOS DESTINOS MÁS ELEGIDOS</h2>
+                <article class="col-3">
+                    <figure><a href="#"><img src="assets/img/londres.png" alt="londres"></a></figure>
+                    <figure><a href="#"><img src="assets/img/dubai.png" alt="dubai"></a></figure>
+                </article>
+                <article class="col-3">
+                    <figure><a href="#"><img src="assets/img/bali.png" alt="bali"></a></figure>
+                    <figure><a href="#"><img src="assets/img/tailandia.png" alt="tailandia"></a></figure>
+                </article>
+                <article class="col-6">
+                    <figure><a href="#"><img src="assets/img/sidney.png" alt="sidney"></a></figure>
+                    <article class="d-flex gap-3">
+                        <figure><a href="#"><img src="assets/img/paris.png" alt="paris"></a></figure>
+                        <figure><a href="#"><img src="assets/img/china.png" alt="china"></a></figure>
+                    </article>
+                </article>
+            </section>
+        </section>
+
+        <section class="container">
+            <section class="row">
+                <article class="col-6 mt-5 d-flex flex-column justify-content-center">
+                    <h3 class="titulos">CON TODA LA EXPERIENCIA <br>OFRECEMOS LO MEJOR</h3>
+                    <p class="exp">Lorem ipsum dolor sit amet consectetur, adipisicing elit. <br>Quas aliquam, hic
+                        tempora inventore suscipit unde.</p>
+                    <section class="d-flex gap-5 mt-5">
+                        <article class="d-flex flex-column align-items-center">
+                            <figure><img src="assets/img/12k.png" alt="12k"></figure>
+                            <p class="textosecundario">Viajes Exitosos</p>
+                        </article>
+                        <article class="d-flex flex-column align-items-center">
+                            <figure><img src="assets/img/2k.png" alt="2k"></figure>
+                            <p class="textosecundario">Clientes Regulares</p>
+                        </article>
+                        <article class="d-flex flex-column align-items-center">
+                            <figure><img src="assets/img/15.png" alt="15"></figure>
+                            <p class="textosecundario">Años de Experiencia</p>
+                        </article>
+                    </section>
+                </article>
+                <figure class="col-6 mt-5 float-end"><img src="assets/img/experiencce.png" alt="experiencce"
+                        class="img-fluid"></figure>
+            </section>
+        </section>
+
+        <section class="container">
+            <section class="row d-flex justify-content-between mt-5 mb-5">
+                <h3 class="titulos mb-5 mt-5">PAQUETES MÁS ELEGIDOS</h3>
+                <article class="col-4 destinoselegidos p-0">
+                    <figure><img src="assets/img/puntacana.png" alt="viajeapuntacana" class="img-fluid"></figure>
+                    <h3 class="text-center">PUNTA CANA - ALL INCLUSIVE</h3>
+                    <section class="d-flex justify-content-between p-3">
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/calendar.png" alt="calendar"></figure>
+                            <p>15 días</p>
+                        </article>
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/user.png" alt="user"></figure>
+                            <p>2 PERSONAS</p>
+                        </article>
+                    </section>
+                    <section class="d-flex justify-content-between align-items-end p-3">
+                        <a href="#" class="d-flex justify-content-center align-items-center gap-3">VER MÁS</a>
+                        <h5>2500 USD</h5>
+                    </section>
+                </article>
+                <article class="col-4 destinoselegidos p-0">
+                    <figure><img src="assets/img/korea.png" alt="viajeakorea" class="img-fluid"></figure>
+                    <h3 class="text-center">KOREA Y JAPÓN - HISTÓRICO</h3>
+                    <section class="d-flex justify-content-between p-3">
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/calendar.png" alt="calendar"></figure>
+                            <p>21 días</p>
+                        </article>
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/user.png" alt="user"></figure>
+                            <p>1 PERSONA</p>
+                        </article>
+                    </section>
+                    <section class="d-flex justify-content-between align-items-end p-3">
+                        <a href="#" class="d-flex justify-content-center align-items-center gap-3">VER MÁS</a>
+                        <h5>5800 USD</h5>
+                    </section>
+                </article>
+                <article class="col-4 destinoselegidos p-0">
+                    <figure><img src="assets/img/europa.png" alt="viajeeuropa" class="img-fluid"></figure>
+                    <h3 class="text-center">EUROPA MÁGICA - 7 PAÍSES</h3>
+                    <section class="d-flex justify-content-between p-3">
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/calendar.png" alt="calendar"></figure>
+                            <p>21 días</p>
+                        </article>
+                        <article class="d-flex gap-3">
+                            <figure><img src="assets/img/user.png" alt="user"></figure>
+                            <p>2 PERSONAS</p>
+                        </article>
+                    </section>
+                    <section class="d-flex justify-content-between align-items-end p-3">
+                        <a href="#" class="d-flex justify-content-center align-items-center gap-3">VER MÁS</a>
+                        <h5>8400 USD</h5>
+                    </section>
+                </article>
+            </section>
+        </section>
+
+        <section class="container">
+            <h3 class="titulos mb-5 mt-5">RESEÑAS</h3>
+            <section class="row p-4 reseñas mb-5">
+                <article class="col-4">
+                    <p class="textosecundario">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus sit,
+                        explicabo provident hic distinctio molestias voluptates nobis alias placeat suscipt earum
+                        debitits recusandae voluptate illum expedita corrupti aliquid doloribus delectus?</p>
+                    <section class="d-flex gap-3 mt-2 mb-2">
+                        <figure><img src="assets/img/reseña1.png" alt="reseña"></figure>
+                        <section>
+                            <p class="m-0"><b>John Deep</b></p>
+                            <figure><img src="assets/img/estrellas.png" alt="estrellas"></figure>
+                        </section>
+                    </section>
+                </article>
+                <article class="col-4">
+                    <p class="textosecundario">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus sit,
+                        explicabo provident hic distinctio molestias voluptates nobis alias placeat suscipt earum
+                        debitits recusandae voluptate illum expedita corrupti aliquid doloribus delectus?</p>
+                    <section class="d-flex gap-3 mt-2 mb-2">
+                        <figure><img src="assets/img/reseña2.png" alt="reseña"></figure>
+                        <section>
+                            <p class="m-0"><b>Ally Gomez</b></p>
+                            <figure><img src="assets/img/estrellas.png" alt="estrellas"></figure>
+                        </section>
+                    </section>
+                </article>
+                <article class="col-4">
+                    <p class="textosecundario">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Minus sit,
+                        explicabo provident hic distinctio molestias voluptates nobis alias placeat suscipt earum
+                        debitits recusandae voluptate illum expedita corrupti aliquid doloribus delectus?</p>
+                    <section class="d-flex gap-3 mt-2 mb-2">
+                        <figure><img src="assets/img/reseña3.png" alt="reseña"></figure>
+                        <section>
+                            <p class="m-0"><b>Alex Bugg</b></p>
+                            <figure><img src="assets/img/estrellas.png" alt="estrellas"></figure>
+                        </section>
+                    </section>
+                </article>
+            </section>
+        </section>
+
+        <section class="container-fluid suscribirse mb-5 mt-5">
+            <section class="row mb-5 mt-5">
+                <article class="col-6">
+                    <h3 class="titulos mb-5 mt-5">SUSCRIBITE PARA OBTENER LOS MEJORES DESCUENTOS</h3>
+                    <form action="#" method="" class="p-2 d-flex justify-content-between">
+                        <input type="email" name="suscribirse" id="suscribirse" placeholder="Coloca tu correo" class="p-2 w-50">
+                        <button type="submit" class="border-0 bg-transparent p-0 col-2 d-flex justify-content-center align-items-center">
+                            SUSCRIBIRSE
+                        </button>
+                    </form>
+                    <p class="textosecundario mt-3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati <br>adipisici sunt in, provident facere ipsam?</p>
+                </article>
+                <figure class="col-6"><img src="assets/img/suscribirse.png" alt="suscribirse" class="float-end"></figure>
+            </section>
+        </section>
+    </main>
+
+    <footer class="container">
+        <section class="row piedepagina mt-5 mb-5 d-flex align-items-start">
+            <article class="col-3 d-flex flex-column gap-3">
+                <figure><img src="assets/img/logofooter.png" alt="logofooter"></figure>
+                <p class="textosecundario mt-2">Lorem ipsum dolor sit amet <br> consectetur adipisicing elit. <br> Commodi, enim.</p>
+                <section class="d-flex gap-3 mt-2">
+                    <figure><a href="#"><img src="assets/img/youtube.png" alt="youtube"></a></figure>
+                    <figure><a href="#"><img src="assets/img/twitter.png" alt="twitter"></a></figure>
+                    <figure><a href="#"><img src="assets/img/facebook.png" alt="facebook"></a></figure>
+                    <figure><a href="#"><img src="assets/img/instagram.png" alt="instagram"></a></figure>
+                </section>
+                <p class="textosecundario mt-2">© 2026 FIAFLIGHTS. All Rights Reserved</p>
+            </article>
+            <article class="col-3 d-flex flex-column gap-3">
+                <h4 class="subtitulo">DESCUBRE</h4>
+                <a href="#">Vuelos</a>
+                <a href="#">Destinos</a>
+                <a href="#">Paquetes</a>
+            </article>
+            <article class="col-3 d-flex flex-column gap-3">
+                <h4 class="subtitulo">LINKS RÁPIDOS</h4>
+                <a href="#">Galeria</a>
+                <a href="#">Login</a>
+                <a href="#">Registro</a>
+            </article>
+            <article class="col-3 d-flex flex-column gap-3">
+                <h4 class="subtitulo">CONTACTO</h4>
+                <section class="d-flex gap-2">
+                    <figure><img src="assets/img/ubicacion.png" alt="ubicacion"></figure>
+                    <a href="https://www.google.com/maps/place/9+de+Julio+785,+T4000+San+Miguel+de+Tucum%C3%A1n,+Tucum%C3%A1n/@-26.8415181,-65.2100831,743m/data=!3m2!1e3!4b1!4m6!3m5!1s0x94225c099df089e5:0x686f2809946b8b63!8m2!3d-26.8415181!4d-65.2075082!16s%2Fg%2F11s9gprq86?entry=ttu&g_ep=EgoyMDI2MDQxMy4wIKXMDSoASAFQAw%3D%3D">9 de Julio 785, SMT</a>
+                </section>
+                <section class="d-flex gap-2">
+                    <figure><img src="assets/img/email.png" alt="email"></figure>
+                    <a href="mailto:fipedruzzi97@gmail.com">fipedruzzi97@gmail.com</a>
+                </section>
+                <section class="d-flex gap-2">
+                    <figure><img src="assets/img/telefono.png" alt="telefono"></figure>
+                    <a href="tel:+543813317758">+54 381 3317758</a>
+                </section>
+            </article>
+        </section>
+
+    </footer>
+
+</body>
+
+</html>

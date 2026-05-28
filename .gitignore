@@ -1,0 +1,15 @@
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# macOS files
+.DS_Store
+
+# IDE / Editor
+.vscode/
+
+# OneDrive
+~$*
+
+# Log files
+*.log
